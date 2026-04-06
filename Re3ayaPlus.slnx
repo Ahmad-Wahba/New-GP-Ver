@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Re3ayaPlus.API/Re3ayaPlus.API.csproj" />
+    <Project Path="src/Re3ayaPlus.Application/Re3ayaPlus.Application.csproj" />
+    <Project Path="src/Re3ayaPlus.Domain/Re3ayaPlus.Domain.csproj" />
+    <Project Path="src/Re3ayaPlus.Infrastructure/Re3ayaPlus.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Re3ayaPlus.Tests/Re3ayaPlus.Tests.csproj" />
+  </Folder>
+</Solution>

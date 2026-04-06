@@ -1,0 +1,6 @@
+@Re3ayaPlus.API_HostAddress = http://localhost:5268
+
+GET {{Re3ayaPlus.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
